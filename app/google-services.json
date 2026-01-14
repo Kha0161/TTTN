@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "328494185280",
+    "firebase_url": "https://nameart-3e2da-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "nameart-3e2da",
+    "storage_bucket": "nameart-3e2da.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:328494185280:android:89492511a9b098119418a5",
+        "android_client_info": {
+          "package_name": "com.demo.glitchnameart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPe0ECIRwcios9MSa-SGBUAGzSL3YWFJ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:328494185280:android:91b5c6697a89493e9418a5",
+        "android_client_info": {
+          "package_name": "com.kha.glitchnameart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPe0ECIRwcios9MSa-SGBUAGzSL3YWFJ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:328494185280:android:3f45c931d107d8ab9418a5",
+        "android_client_info": {
+          "package_name": "com.kha.nameart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPe0ECIRwcios9MSa-SGBUAGzSL3YWFJ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

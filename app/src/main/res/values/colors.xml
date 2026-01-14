@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorAccent">#ff4081</color>
+    <color name="colorPrimary">#3f51b5</color>
+    <color name="colorPrimaryDark">#3387b8</color>
+    <color name="error_color_material">#f4511e</color>
+    <color name="fill">#3387b8</color>
+    <color name="first_color">#18ffff</color>
+    <color name="second_color">#b270ff</color>
+    <color name="top_bar">#4040ec</color>
+    <color name="unfill">#cdc8c8</color>
+</resources>
